@@ -1,0 +1,5 @@
+﻿Create Log
+
+- Removed arrow buttons and drag handle; column order is now drag-and-drop only.
+- Updated for_ami.txt with drag-and-drop usability feedback.
+- 제한된 드래그 시작 영역(헤더)으로 변경하고 헤더에 드래그 커서/선택 방지 추가, 입력/삭제 버튼 드래그 전파 차단.

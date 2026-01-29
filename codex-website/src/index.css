@@ -1,0 +1,51 @@
+﻿@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: radial-gradient(circle at 15% 20%, rgba(255, 231, 214, 0.75), transparent 60%),
+    radial-gradient(circle at 90% 10%, rgba(217, 232, 255, 0.7), transparent 45%),
+    linear-gradient(120deg, #f6f1ea 0%, #eef4ff 55%, #f9f6ff 100%);
+  color: #0f172a;
+  min-height: 100vh;
+}
+
+.dark body {
+  background: radial-gradient(circle at 15% 20%, rgba(36, 54, 84, 0.7), transparent 60%),
+    radial-gradient(circle at 90% 10%, rgba(48, 30, 64, 0.6), transparent 45%),
+    linear-gradient(120deg, #0b1120 0%, #111827 60%, #1f2937 100%);
+  color: #e2e8f0;
+}
+
+.confetti-piece {
+  position: absolute;
+  width: 10px;
+  height: 14px;
+  opacity: 0.9;
+  border-radius: 2px;
+  animation: confetti-fall 1.8s ease-in-out forwards;
+}
+
+@keyframes confetti-fall {
+  0% {
+    transform: translate3d(0, -20px, 0) rotate(0deg);
+    opacity: 0;
+  }
+  10% {
+    opacity: 1;
+  }
+  100% {
+    transform: translate3d(0, 360px, 0) rotate(260deg);
+    opacity: 0;
+  }
+}

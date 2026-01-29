@@ -1,0 +1,8 @@
+Code Review for Ami
+
+Improvements
+1) Column drag can fail when users start dragging on inputs/buttons; consider adding a dedicated drag handle area in the column header and attach drag events there.
+2) If drag should be allowed anywhere, add CSS like `user-select: none` on draggable header and stop propagation on inputs to reduce accidental drag-blocking.
+
+Feature Ideas
+- Optional: show a small drag-handle icon to communicate the drag affordance.
